@@ -10,7 +10,7 @@ License 客户端 Feign 传输装配（javax 线，Spring Boot 2.7.9 / Java 8）
 ## 依赖坐标
 
 ```gradle
-implementation 'io.github.sure-zzzzzz:simple-license-aksk-feign-client-starter:2simple-license-aksk-feign-client-starter:2.1.0'
+implementation 'io.github.sure-zzzzzz:simple-license-aksk-feign-client-starter:2.1.1'
 implementation 'io.github.sure-zzzzzz:simple-license-client-core:2.0.1'
 // 本件传递正式 AKSK Feign 底座，宿主仍需配置认证客户端
 ```
