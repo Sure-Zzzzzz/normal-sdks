@@ -1,7 +1,7 @@
 # simple-iam-aksk-feign-client-starter
 
 Feign 装配的 IAM openapi client（Spring Cloud OpenFeign 3.x，Spring Boot 2.x 宿主）：直接引用
-aksk 底座 `simple-aksk-feign-redis-client-starter:3.1.0`，提供十一族契约接口、共 49 个方法——
+aksk 底座 `simple-aksk-feign-redis-client-starter:3.1.1`，提供十一族契约接口、共 49 个方法——
 `IamUserFeignClient` / `IamDepartmentFeignClient` / `IamOpenRoleFeignClient` / `IamApplicationFeignClient`、六族 openapi 接口（messages/sessions/permissions/user-groups/role-catalog/statistics）及 `IamPortalApplicationFeignClient`。
 宿主 `@EnableFeignClients` 扫描后 Authorization 头由底座令牌链自动注入，本模块为契约接口层，
 无自有装配面。
@@ -38,7 +38,7 @@ Feign 自带重试必须显式关闭（幂等语义由调用方负责）。
 | 依赖 | 传递方式 | 说明 |
 |------|---------|------|
 | `simple-iam-client-core:1.0.5` | `api` 编译期传递 | 契约常量/异常族 |
-| `simple-aksk-feign-redis-client-starter:3.1.0` | `implementation` 运行时传递 | `@AkskClientFeignClient` 元注解 + 认证拦截器装配 |
+| `simple-aksk-feign-redis-client-starter:3.1.1` | `implementation` 运行时传递 | `@AkskClientFeignClient` 元注解 + 认证拦截器装配 |
 | Spring Cloud OpenFeign 3.x | `compileOnly`，**宿主自行引入** | 版本随宿主 Spring Boot 线 |
 | Spring Boot AutoConfiguration | `compileOnly` | — |
 
@@ -48,7 +48,7 @@ Feign 自带重试必须显式关闭（幂等语义由调用方负责）。
 
 ```gradle
 dependencies {
-    implementation 'io.github.sure-zzzzzz:simple-iam-aksk-feign-client-starter:1.1.3'
+    implementation 'io.github.sure-zzzzzz:simple-iam-aksk-feign-client-starter:1.1.4'
     implementation 'org.springframework.cloud:spring-cloud-starter-openfeign'
     implementation 'org.springframework.boot:spring-boot-starter-web'
 }
