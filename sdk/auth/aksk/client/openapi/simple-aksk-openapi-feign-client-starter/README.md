@@ -20,7 +20,7 @@ OpenAPI（20 端点）。接口标注 AKSK 底座（javax 线）的 `@AkskClient
 
 ```groovy
 dependencies {
-    implementation 'io.github.sure-zzzzzz:simple-aksk-openapi-feign-client-starter:1.1.1'
+    implementation 'io.github.sure-zzzzzz:simple-aksk-openapi-feign-client-starter:1.1.2'
     implementation 'org.springframework.cloud:spring-cloud-starter-openfeign'
     implementation 'io.github.openfeign:feign-hc5'
     implementation 'org.springframework.boot:spring-boot-starter-data-redis'
@@ -49,12 +49,18 @@ dependencies {
 
 ## 版本历史
 
+### 1.1.2 (2026-11-27)
+
+- AKSK Feign 底座升级到 3.1.1，级联 SmartCache 2.2.1。
+- 公开 API、配置键和业务调用契约不变；升级只需替换固定坐标。
+
+详见 [CHANGELOG.1.1.2.md](CHANGELOG.1.1.2.md)。
 ### 1.1.0
 
-- 对接 AKSK Feign 底座 3.1.0，支持 AKP Profile。
+- 对接 AKSK Feign 底座 3.1.1，支持 AKP Profile。
 - 20 端点契约和默认 Feign 行为不变；契约 core 保持 1.0.2。
 
 ## 验证
 
-模块完整测试与真实 E2E（六步闭环同家族口径，清理后 404 裸 FeignException 口径）结果见
-`LOCAL_TEST_COMMANDS.md`；实证基线 Spring Boot 2.7.9 × Java 8。
+模块完整测试与真实 E2E（六步闭环同家族口径，清理后 404 裸 FeignException 口径）已通过；实证基线
+Spring Boot 2.7.9 × Java 8。
