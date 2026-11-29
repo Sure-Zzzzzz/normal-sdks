@@ -34,5 +34,5 @@
 
 ## 测试
 
-- Spring Boot 2.7.9 / 2.4.5 / 2.3.12.RELEASE / 2.2.13.RELEASE 四版本矩阵，每版本 17 个测试全绿（真实 Redis + AKSK Server E2E，含 `/api/token/statistics` 管理接口真实调用），命令与记录见 [LOCAL_TEST_COMMANDS.md](LOCAL_TEST_COMMANDS.md)。
+- Spring Boot 2.7.9 / 2.4.5 / 2.3.12.RELEASE / 2.2.13.RELEASE 四版本矩阵，每版本 17 个测试全绿（真实 Redis + AKSK Server E2E，含 `/api/token/statistics` 管理接口真实调用）。
 - 测试配置修复：补齐 Redis Route 数据源、`lock.redis.route` 与 `cache.route.scan-enabled`（`clearToken()` 测试隔离依赖扫删 L2），Server 端口示例修正为 8280。
