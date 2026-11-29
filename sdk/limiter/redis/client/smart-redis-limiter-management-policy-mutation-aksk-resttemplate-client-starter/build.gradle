@@ -4,7 +4,7 @@ dependencies {
     api 'io.github.sure-zzzzzz:smart-redis-limiter-management-policy-mutation-client-core:1.0.0'
 
     // aksk 底座：提供 akskClientRestTemplate（认证+连接池+超时），本模块代码不 import 底座类型
-    implementation 'io.github.sure-zzzzzz:simple-aksk-resttemplate-redis-client-starter:3.1.0'
+    implementation 'io.github.sure-zzzzzz:simple-aksk-resttemplate-redis-client-starter:3.1.1'
 
     // Spring Boot（compileOnly，宿主自行引入）
     compileOnly 'org.springframework.boot:spring-boot-autoconfigure'

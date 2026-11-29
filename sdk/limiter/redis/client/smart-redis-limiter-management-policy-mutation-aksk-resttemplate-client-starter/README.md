@@ -6,7 +6,7 @@
 ## 接入
 
 ```gradle
-implementation 'io.github.sure-zzzzzz:smart-redis-limiter-management-policy-mutation-aksk-resttemplate-client-starter:1smart-redis-limiter-management-policy-mutation-aksk-resttemplate-client-starter:1.1.0'
+implementation 'io.github.sure-zzzzzz:smart-redis-limiter-management-policy-mutation-aksk-resttemplate-client-starter:1.1.1'
 implementation 'org.springframework.boot:spring-boot-starter-web'
 implementation 'org.apache.httpcomponents:httpclient:4.5.13'
 ```
