@@ -27,7 +27,7 @@ implementation 'io.github.sure-zzzzzz:artifact-name:version'
 |---|---:|---:|---|
 | `simple-redis-route-starter` | 1.2.2 | — | javax Redis 路由与 Cluster 接入 |
 | `simple-redis-route-jakarta-starter` | — | 1.0.0 | Jakarta Redis 路由 |
-| `smart-cache-starter` | 2.2.0 | — | L1/L2 缓存 |
+| `smart-cache-starter` | 2.2.1 | — | L1/L2 缓存 |
 | `smart-cache-jakarta-starter` | — | 1.0.0 | Jakarta 缓存装配 |
 | `simple-redis-lock-starter` | 1.2.2 | — | 分布式锁 |
 | `simple-redis-lock-jakarta-starter` | — | 1.0.0 | Jakarta 分布式锁 |
@@ -38,11 +38,11 @@ implementation 'io.github.sure-zzzzzz:artifact-name:version'
 | `smart-redis-limiter-management-starter` | 2.2.0 | — | 独立的 Limiter Management 服务 |
 | `smart-redis-limiter-management-iam-directory-starter` | 1.1.0 | — | Management IAM 目录接入 |
 | `smart-redis-limiter-management-client-core` | 1.0.0 | — | 限流快照读取契约 |
-| `smart-redis-limiter-management-aksk-resttemplate-client-starter` | 1.0.0 | — | javax 快照读取 AKSK 传输 |
-| `smart-redis-limiter-management-aksk-resttemplate-client-jakarta-starter` | — | 1.0.0 | Jakarta 快照读取 AKSK 传输 |
+| `smart-redis-limiter-management-aksk-resttemplate-client-starter` | 1.1.1 | — | javax 快照读取 AKSK 传输，支持 AKP Profile |
+| `smart-redis-limiter-management-aksk-resttemplate-client-jakarta-starter` | — | 1.1.0 | Jakarta 快照读取 AKSK 传输，支持 AKP Profile |
 | `smart-redis-limiter-management-policy-mutation-client-core` | 1.0.0 | — | 策略变更契约 |
-| `smart-redis-limiter-management-policy-mutation-aksk-resttemplate-client-starter` | 1.0.0 | — | javax 策略变更 AKSK 传输 |
-| `smart-redis-limiter-management-policy-mutation-aksk-resttemplate-client-jakarta-starter` | — | 1.0.0 | Jakarta 策略变更 AKSK 传输 |
+| `smart-redis-limiter-management-policy-mutation-aksk-resttemplate-client-starter` | 1.1.1 | — | javax 策略变更 AKSK 传输，支持 AKP Profile |
+| `smart-redis-limiter-management-policy-mutation-aksk-resttemplate-client-jakarta-starter` | — | 1.1.0 | Jakarta 策略变更 AKSK 传输，支持 AKP Profile |
 | `smart-redis-limiter-metrics-starter` | 1.0.0 | — | 限流指标 |
 | `smart-redis-limiter-audit-listener-starter` | 2.1.0 | — | 限流执行审计 |
 | `smart-redis-limiter-audit-listener-jakarta-starter` | — | 1.0.0 | Jakarta 限流执行审计 |
@@ -107,10 +107,10 @@ implementation 'io.github.sure-zzzzzz:artifact-name:version'
 | Artifact | javax | jakarta | 说明 |
 |---|---:|---:|---|
 | `simple-iam-core` | 1.1.0 | — | IAM 协议核心 |
-| `simple-iam-server-core` / `simple-iam-server-starter` | 1.3.6 / 1.3.8 | — | OAuth 2.1、PKCE、RBAC、门户与开放 API |
-| `simple-iam-client-core` | 1.0.4 | — | IAM 开放 API 契约 |
-| `simple-iam-aksk-feign-client-starter` / `simple-iam-aksk-resttemplate-client-starter` | 1.0.3 / 1.0.3 | — | SB2 认证传输 |
-| `simple-iam-aksk-feign-client-jakarta-starter` / `simple-iam-aksk-resttemplate-client-jakarta-starter` | — | 1.0.3 / 1.0.3 | Jakarta 认证传输 |
+| `simple-iam-server-core` / `simple-iam-server-starter` | 1.3.6 / 1.3.9 | — | OAuth 2.1、PKCE、RBAC、门户与开放 API |
+| `simple-iam-client-core` | 1.0.5 | — | IAM 开放 API 契约，manifest 携带 DATA 声明 |
+| `simple-iam-aksk-feign-client-starter` / `simple-iam-aksk-resttemplate-client-starter` | 1.1.4 / 1.1.2 | — | SB2 认证传输，支持 AKP Profile 与 manifest DATA 声明 |
+| `simple-iam-aksk-feign-client-jakarta-starter` / `simple-iam-aksk-resttemplate-client-jakarta-starter` | — | 1.1.3 / 1.1.1 | Jakarta 认证传输，支持 AKP Profile 与 manifest DATA 声明 |
 | `simple-iam-resource-core` / `simple-iam-resource-server-starter` | 1.0.0 / 1.0.0 | — | IAM Resource Provider |
 | `simple-iam-resource-server-jakarta-starter` | — | 1.0.0 | Jakarta Resource Provider |
 | `simple-iam-server-audit-listener-starter` | 1.0.0 | — | Server 审计 |
@@ -128,13 +128,13 @@ implementation 'io.github.sure-zzzzzz:artifact-name:version'
 | Artifact | javax | jakarta | 说明 |
 |---|---:|---:|---|
 | `simple-aksk-core` | 3.0.2 | — | AKSK 协议核心 |
-| `simple-aksk-server-core` / `simple-aksk-server-starter` | 3.0.4 / 3.2.2 | — | OAuth2、JWE、AKP/AKU 与应用授权 |
-| `simple-aksk-client-core` | 3.0.0 | — | javax Client 核心 |
-| `simple-aksk-redis-token-manager` / `simple-aksk-feign-redis-client-starter` / `simple-aksk-resttemplate-redis-client-starter` | 3.0.2 / 3.0.2 / 3.0.2 | — | Redis 客户端三件套 |
-| `simple-aksk-client-core-jakarta` / `simple-aksk-redis-token-manager-jakarta-starter` / `simple-aksk-feign-redis-client-jakarta-starter` / `simple-aksk-resttemplate-redis-client-jakarta-starter` | — | 1.0.0 / 1.0.0 / 1.0.0 / 1.0.0 | Jakarta Redis 客户端四件套 |
-| `simple-aksk-openapi-client-core` | 1.0.1 | — | 管理 OpenAPI 契约 |
-| `simple-aksk-openapi-feign-client-starter` / `simple-aksk-openapi-resttemplate-client-starter` | 1.0.0 / 1.0.0 | — | SB2 OpenAPI 传输 |
-| `simple-aksk-openapi-feign-client-jakarta-starter` / `simple-aksk-openapi-resttemplate-client-jakarta-starter` | — | 1.0.0 / 1.0.0 | Jakarta OpenAPI 传输 |
+| `simple-aksk-server-core` / `simple-aksk-server-starter` | 3.0.4 / 3.2.3 | — | OAuth2、JWE、AKP/AKU 与应用授权 |
+| `simple-aksk-client-core` | 3.1.0 | — | javax Client 核心，支持 AKP Profile |
+| `simple-aksk-redis-token-manager` / `simple-aksk-feign-redis-client-starter` / `simple-aksk-resttemplate-redis-client-starter` | 3.1.1 / 3.1.1 / 3.1.1 | — | Redis 客户端三件套，支持 AKP Profile；运行时收敛 SmartCache 2.2.1 |
+| `simple-aksk-client-core-jakarta` / `simple-aksk-redis-token-manager-jakarta-starter` / `simple-aksk-feign-redis-client-jakarta-starter` / `simple-aksk-resttemplate-redis-client-jakarta-starter` | — | 1.1.0 / 1.1.0 / 1.1.0 / 1.1.0 | Jakarta Redis 客户端四件套，支持 AKP Profile |
+| `simple-aksk-openapi-client-core` | 1.0.2 | — | 管理 OpenAPI 契约（1.0.2 新增配置键常量） |
+| `simple-aksk-openapi-feign-client-starter` / `simple-aksk-openapi-resttemplate-client-starter` | 1.1.2 / 1.1.1 | — | SB2 OpenAPI 传输，支持 AKP Profile |
+| `simple-aksk-openapi-feign-client-jakarta-starter` / `simple-aksk-openapi-resttemplate-client-jakarta-starter` | — | 1.1.0 / 1.1.0 | Jakarta OpenAPI 传输，支持 AKP Profile |
 | `simple-aksk-resource-core` / `simple-aksk-resource-server-starter` | 3.0.0 / 3.1.0 | — | javax AKSK Resource Provider |
 | `simple-aksk-resource-server-jakarta-starter` | — | 1.0.0 | Jakarta Resource Provider |
 | `simple-aksk-resource-server-metrics-starter` / `simple-aksk-server-metrics-starter` | 1.0.0 / 1.0.0 | — | Resource/Server 指标 |
@@ -157,20 +157,20 @@ implementation 'io.github.sure-zzzzzz:artifact-name:version'
 | 领域 | Artifact | javax | jakarta | 说明 |
 |---|---|---:|---:|---|
 | KMS | `smart-kms-core` / `smart-kms-server-starter` | 2.0.0 / 2.0.2 | — | 密钥领域核心与 Server |
-| KMS | `simple-kms-client-core` / `simple-kms-aksk-feign-client-starter` / `simple-kms-aksk-resttemplate-client-starter` | 2.0.0 / 2.0.0 / 2.0.0 | — | KMS 调用契约与 SB2 传输 |
-| KMS | `simple-kms-aksk-feign-client-jakarta-starter` / `simple-kms-aksk-resttemplate-client-jakarta-starter` | — | 1.0.0 / 1.0.0 | Jakarta KMS 传输 |
-| License | `smart-license-core` / `smart-license-server-starter` | 2.0.0 / 2.0.0 | — | License 契约与 Server |
+| KMS | `simple-kms-client-core` / `simple-kms-aksk-feign-client-starter` / `simple-kms-aksk-resttemplate-client-starter` | 2.0.0 / 2.1.2 / 2.1.1 | — | KMS 调用契约与 SB2 传输，传输件支持 AKP Profile |
+| KMS | `simple-kms-aksk-feign-client-jakarta-starter` / `simple-kms-aksk-resttemplate-client-jakarta-starter` | — | 1.1.0 / 1.1.0 | Jakarta KMS 传输，支持 AKP Profile |
+| License | `smart-license-core` / `smart-license-server-starter` | 2.1.0 / 2.1.0 | — | License 契约与 Server，Grant customerId 和角色 DATA 模板校验 |
 | License | `smart-license-limiter-policy-adaptor-starter` / `simple-license-audit-listener-starter` | 2.0.0 / 2.0.0 | — | 可选限流策略投影与审计 |
 | License | `simple-license-client-core` / `simple-license-verifier-starter` | 2.0.1 / 2.0.1 | — | 远程客户端、在线/离线验证 |
-| License | `simple-license-aksk-feign-client-starter` / `simple-license-aksk-resttemplate-client-starter` | 2.0.0 / 2.0.0 | — | SB2 AKSK 传输 |
-| License | `simple-license-aksk-feign-client-jakarta-starter` / `simple-license-aksk-resttemplate-client-jakarta-starter` | — | 2.0.0 / 2.0.0 | Jakarta AKSK 传输 |
+| License | `simple-license-aksk-feign-client-starter` / `simple-license-aksk-resttemplate-client-starter` | 2.1.1 / 2.1.1 | — | SB2 AKSK 传输，支持 AKP Profile |
+| License | `simple-license-aksk-feign-client-jakarta-starter` / `simple-license-aksk-resttemplate-client-jakarta-starter` | — | 2.1.0 / 2.1.0 | Jakarta AKSK 传输，支持 AKP Profile |
 | CRM | `simple-crm-server-core` / `simple-crm-server-starter` | 2.1.0 / 1.1.0 | — | CRM 领域核心与 Server |
-| CRM | `simple-crm-client-core` / `simple-crm-aksk-feign-client-starter` / `simple-crm-aksk-resttemplate-client-starter` | 1.1.0 / 1.1.0 / 1.1.0 | — | SB2 CRM 客户端 |
-| CRM | `simple-crm-aksk-feign-client-jakarta-starter` / `simple-crm-aksk-resttemplate-client-jakarta-starter` | — | 1.1.0 / 1.1.0 | Jakarta 客户端 |
+| CRM | `simple-crm-client-core` / `simple-crm-aksk-feign-client-starter` / `simple-crm-aksk-resttemplate-client-starter` | 1.1.0 / 1.2.2 / 1.2.1 | — | CRM 契约与 SB2 客户端，传输件支持 AKP Profile |
+| CRM | `simple-crm-aksk-feign-client-jakarta-starter` / `simple-crm-aksk-resttemplate-client-jakarta-starter` | — | 1.2.0 / 1.2.0 | Jakarta 客户端，支持 AKP Profile |
 | CRM | `simple-crm-audit-listener-starter` | 1.0.0 | — | CRM 审计 |
 | Feedback | `simple-feedback-server-core` / `simple-feedback-server-starter` / `simple-feedback-iam-adaptor-starter` | 1.0.1 / 1.0.1 / 1.0.1 | — | Feedback 服务与 IAM 协作 |
-| Feedback | `simple-feedback-client-core` / `simple-feedback-aksk-feign-client-starter` / `simple-feedback-aksk-resttemplate-client-starter` | 1.0.1 / 1.0.1 / 1.0.1 | — | SB2 Feedback 客户端 |
-| Feedback | `simple-feedback-aksk-feign-client-jakarta-starter` / `simple-feedback-aksk-resttemplate-client-jakarta-starter` | — | 1.0.1 / 1.0.1 | Jakarta Feedback 客户端 |
+| Feedback | `simple-feedback-client-core` / `simple-feedback-aksk-feign-client-starter` / `simple-feedback-aksk-resttemplate-client-starter` | 1.0.1 / 1.1.2 / 1.1.1 | — | Feedback 契约与 SB2 客户端，传输件支持 AKP Profile |
+| Feedback | `simple-feedback-aksk-feign-client-jakarta-starter` / `simple-feedback-aksk-resttemplate-client-jakarta-starter` | — | 1.1.0 / 1.1.0 | Jakarta Feedback 客户端，支持 AKP Profile |
 | Ticket | `simple-ticket-server-core` / `simple-ticket-server-starter` / `simple-ticket-iam-adaptor-starter` | 1.0.0 / 1.0.1 / 1.0.0 | — | 工单领域、Server 与 IAM 适配 |
 
 文档：[KMS](docs/business/密钥管理-KMS.md)、[License Server](sdk/license/server/smart-license-server-starter/README.md)、[CRM](docs/business/客户管理-CRM.md)、[Feedback](docs/business/产品反馈-Feedback.md)、[Ticket](docs/business/业务工单-Ticket.md)。KMS contract 是 OpenAPI 文档模块，不构建 Maven artifact；License runtime 是部署宿主，不是 SDK 发布物；Ticket Web 是外部应用。
