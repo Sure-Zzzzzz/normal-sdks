@@ -1,8 +1,8 @@
 # Simple AKSK Feign Redis Client Starter
 
-> **2.x 已封版**：2.x 文档冻结快照见 [README.2.x.md](README.2.x.md)；本文档对应 **3.1.0**。
+> **2.x 已封版**：2.x 文档冻结快照见 [README.2.x.md](README.2.x.md)；本文档对应 **3.1.1**。
 
-[![Version](https://img.shields.io/badge/version-3.1.0-blue.svg)](https://github.com/Sure-Zzzzzz/normal-sdks)
+[![Version](https://img.shields.io/badge/version-3.1.1-blue.svg)](https://github.com/Sure-Zzzzzz/normal-sdks)
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
 
 基于 Spring Cloud OpenFeign 的 AKSK 客户端 Starter,集成 Redis Token Manager，提供开箱即用的声明式 HTTP 客户端和灵活的组件选择。
@@ -64,7 +64,7 @@
 
 | 依赖 | 传递方式 | 说明 |
 |------|---------|------|
-| `simple-aksk-redis-token-manager:3.1.0` | `implementation` 运行时传递 | Token 管理（`TokenManager` / `ProfileTokenManager`），级联 `simple-aksk-client-core:3.1.0`；直接使用 client-core API 需自行引入 |
+| `simple-aksk-redis-token-manager:3.1.1` | `implementation` 运行时传递 | Token 管理（`TokenManager` / `ProfileTokenManager`），级联 `simple-aksk-client-core:3.1.0`；直接使用 client-core API 需自行引入 |
 | `smart-cache-starter:2.2.0` | 经 token-manager 运行时传递 | L1+L2 缓存、分布式锁、Pub/Sub，开箱即用；直接使用 smart-cache API 需自行引入 |
 | Spring Cloud OpenFeign | `compileOnly`，**使用方必须自行引入** | 声明式 HTTP 客户端 |
 | Spring Boot / Spring Data Redis | `compileOnly`，**使用方必须自行引入** | 自动配置与 Redis 操作 |
@@ -76,11 +76,11 @@
 
 ```gradle
 dependencies {
-    implementation 'io.github.sure-zzzzzz:simple-aksk-feign-redis-client-starter:3.1.0'
+    implementation 'io.github.sure-zzzzzz:simple-aksk-feign-redis-client-starter:3.1.1'
 }
 ```
 
-**重要说明**：核心依赖 `simple-aksk-redis-token-manager:3.1.0`（连带 smart-cache 运行时组件）运行时自动传递、开箱即用；直接使用 `ProfileTokenManager` / client-core 类型的代码请自行引入对应坐标。Spring Cloud OpenFeign 等使用 `compileOnly` 声明、不会传递，请根据您的 Spring Boot 版本自行引入以下依赖：
+**重要说明**：核心依赖 `simple-aksk-redis-token-manager:3.1.1`（连带 SmartCache 2.2.1 运行时组件）运行时自动传递、开箱即用；直接使用 `ProfileTokenManager` / client-core 类型的代码请自行引入对应坐标。Spring Cloud OpenFeign 等使用 `compileOnly` 声明、不会传递，请根据您的 Spring Boot 版本自行引入以下依赖：
 
 **必需依赖：**
 
@@ -498,6 +498,12 @@ feign:
 
 ## 版本历史
 
+### 3.1.1 (2026-11-27)
+
+- 运行时 Token Manager 升级到 3.1.1，级联 SmartCache 2.2.1 载荷协议版本。
+- 公开 API、配置键和业务调用契约不变；升级只需替换固定坐标。
+
+详见 [CHANGELOG.3.1.1.md](CHANGELOG.3.1.1.md)。
 ### 3.1.0
 
 - 升级 Token Manager 与 Client Core 至 3.1.0，支持多 AKP Profile。

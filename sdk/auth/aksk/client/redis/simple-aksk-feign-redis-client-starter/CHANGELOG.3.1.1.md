@@ -1,0 +1,16 @@
+# Changelog - simple-aksk-feign-redis-client-starter 3.1.1
+
+## [3.1.1] - 2026-11-27
+
+### Dependencies
+
+- 运行时 Token Manager 升级到 3.1.1，级联 SmartCache 2.2.1 载荷协议版本。
+
+### Compatibility
+
+- 公开 API、配置键、错误语义和业务调用契约不变。
+- 旧版本固定坐标继续可用；升级时只需替换本模块固定坐标。
+
+### Validation
+
+- Spring Boot 2.7.9 / Java 8 全量回归通过：`20` tests、`0` skipped、`0` failures、`0` errors；已核对 JUnit XML。
