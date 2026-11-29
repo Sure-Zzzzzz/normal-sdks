@@ -10,7 +10,7 @@
 dependencies {
     implementation 'io.github.sure-zzzzzz:simple-crm-aksk-resttemplate-client-starter:1.1.0'
     implementation 'org.springframework.boot:spring-boot-starter-web'
-    implementation 'io.github.sure-zzzzzz:simple-aksk-resttemplate-redis-client-starter:3.1.0'
+    implementation 'io.github.sure-zzzzzz:simple-aksk-resttemplate-redis-client-starter:3.1.1'
     // AKSK 底座运行链的宿主义务件（底座 compileOnly 不传递）：
     implementation 'org.springframework.boot:spring-boot-starter-data-redis'
     implementation 'org.springframework.boot:spring-boot-starter-aop'
