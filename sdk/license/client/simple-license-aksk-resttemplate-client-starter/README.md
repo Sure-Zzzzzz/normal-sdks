@@ -10,7 +10,7 @@ License 客户端 RestTemplate 传输装配（javax 线，Spring Boot 2.7.9 / Ja
 ## 依赖坐标
 
 ```gradle
-implementation 'io.github.sure-zzzzzz:simple-license-aksk-resttemplate-client-starter:2simple-license-aksk-resttemplate-client-starter:2.1.0'
+implementation 'io.github.sure-zzzzzz:simple-license-aksk-resttemplate-client-starter:2.1.1'
 implementation 'io.github.sure-zzzzzz:simple-license-client-core:2.0.1'
 // AKSK RestTemplate 底座由你的 AKSK 接入提供（本件对底座零类型 import，仅运行时复用其 Bean）
 ```
