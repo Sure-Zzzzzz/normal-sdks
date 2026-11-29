@@ -8,7 +8,7 @@
 dependencies {
     implementation 'io.github.sure-zzzzzz:simple-feedback-aksk-resttemplate-client-starter:1.0.1'
     implementation 'io.github.sure-zzzzzz:simple-feedback-client-core:1.0.1'
-    implementation 'io.github.sure-zzzzzz:simple-aksk-resttemplate-redis-client-starter:3.1.0'
+    implementation 'io.github.sure-zzzzzz:simple-aksk-resttemplate-redis-client-starter:3.1.1'
     implementation 'org.springframework.boot:spring-boot-starter-web'
 }
 ```
