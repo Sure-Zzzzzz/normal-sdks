@@ -1,7 +1,7 @@
 # simple-iam-aksk-resttemplate-client-starter
 
 RestTemplate 装配的 IAM openapi client（Spring Boot 2.x 宿主）：直接引用 aksk 底座
-`simple-aksk-resttemplate-redis-client-starter:3.1.0`，连接池、超时与 AKSK 认证头全部复用底座
+`simple-aksk-resttemplate-redis-client-starter:3.1.1`，连接池、超时与 AKSK 认证头全部复用底座
 `akskClientRestTemplate`，本模块在其上装配 core 十一接口（1.0.3 起含 Portal 可信应用路由投影）的默认实现——
 `IamUserRestTemplateClient` / `IamDepartmentRestTemplateClient` / `IamOpenRoleRestTemplateClient` 等，1.0.2 起含 `IamApplicationRestTemplateClient` 与六族新实现，1.0.3 起含 `IamPortalApplicationRestTemplateClient`。
 
@@ -36,7 +36,7 @@ open-roles 族返回 `IamOpenRolePage`（server 自持：items/total，**页码 
 | 依赖 | 传递方式 | 说明 |
 |------|---------|------|
 | `simple-iam-client-core:1.0.5` | `api` 编译期传递 | 契约层：接口/模型/常量/异常族 |
-| `simple-aksk-resttemplate-redis-client-starter:3.1.0` | `implementation` 运行时传递 | aksk 底座：akskClientRestTemplate + 令牌链 |
+| `simple-aksk-resttemplate-redis-client-starter:3.1.1` | `implementation` 运行时传递 | aksk 底座：akskClientRestTemplate + 令牌链 |
 | Spring Boot Web / HttpClient 4 | `compileOnly`，**宿主自行引入** | RestTemplate 与连接池 |
 | Spring Boot AutoConfiguration | `compileOnly` | 自动装配 |
 
@@ -46,7 +46,7 @@ open-roles 族返回 `IamOpenRolePage`（server 自持：items/total，**页码 
 
 ```gradle
 dependencies {
-    implementation 'io.github.sure-zzzzzz:simple-iam-aksk-resttemplate-client-starter:1.1.1'
+    implementation 'io.github.sure-zzzzzz:simple-iam-aksk-resttemplate-client-starter:1.1.2'
     implementation 'org.springframework.boot:spring-boot-starter-web'
     implementation 'org.apache.httpcomponents:httpclient:4.5.13'
     implementation 'org.springframework.boot:spring-boot-starter-data-redis'
