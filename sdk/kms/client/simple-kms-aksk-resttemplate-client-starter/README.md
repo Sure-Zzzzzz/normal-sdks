@@ -2,13 +2,13 @@
 
 为 Spring Boot 2 应用提供 `KmsClient`：用 Java 方法调用密钥管理服务（KMS）的密钥管理、精确授权策略、签名验签、信封加解密和公钥查询接口。请求通过访问密钥凭据（AKSK）底座创建的 `akskClientRestTemplate` 发送，由底座获取访问令牌并添加认证头。本模块不创建第二套 HTTP 连接池或管理 AKSK 凭据。
 
-适合已使用 RestTemplate、需要在服务端调用 KMS 的应用。当前版本为 `2simple-kms-aksk-resttemplate-client-starter:2.1.0`，对接 `smart-kms-server-starter:2simple-kms-aksk-resttemplate-client-starter:2.1.0` 的 `/api/kms` 接口，公开 Java 契约来自 `simple-kms-client-core:2simple-kms-aksk-resttemplate-client-starter:2.1.0`。
+适合已使用 RestTemplate、需要在服务端调用 KMS 的应用。当前版本为 `2.1.1`，对接 `smart-kms-server-starter:2.0.2` 的 `/api/kms` 接口，公开 Java 契约来自 `simple-kms-client-core:2.0.0`。
 
 ## 接入
 
 ```groovy
 dependencies {
-    implementation 'io.github.sure-zzzzzz:simple-kms-aksk-resttemplate-client-starter:2simple-kms-aksk-resttemplate-client-starter:2.1.0'
+    implementation 'io.github.sure-zzzzzz:simple-kms-aksk-resttemplate-client-starter:2.1.1'
     implementation 'org.springframework.boot:spring-boot-starter-web'
     implementation 'org.springframework.boot:spring-boot-starter-data-redis'
     implementation 'org.springframework.boot:spring-boot-starter-aop'
@@ -88,7 +88,7 @@ public class KeyReader {
 
 ## 兼容性
 
-使用 Java 8、Gradle 7.6，在 Spring Boot `2.2.13.RELEASE`、`2.3.12.RELEASE`、`2.4.5`、`2.7.9` 上完成模块测试；使用应用级凭据（AKP）经 AKSK、Redis 和 KMS 完成创建、查询、自授 SIGN/VERIFY、签名、验签、安排销毁的真实六步调用。六步联调不代表全部 16 个方法都经过真实服务验证。Spring Boot 3 / Java 17 应用选用 `simple-kms-aksk-resttemplate-client-jakarta-starter:1simple-kms-aksk-resttemplate-client-starter:2.1.0`。
+使用 Java 8、Gradle 7.6，在 Spring Boot `2.2.13.RELEASE`、`2.3.12.RELEASE`、`2.4.5`、`2.7.9` 上完成模块测试；使用应用级凭据（AKP）经 AKSK、Redis 和 KMS 完成创建、查询、自授 SIGN/VERIFY、签名、验签、安排销毁的真实六步调用。六步联调不代表全部 16 个方法都经过真实服务验证。Spring Boot 3 / Java 17 应用选用 `simple-kms-aksk-resttemplate-client-jakarta-starter:1.1.0`。
 
 ## AKP Profile
 
