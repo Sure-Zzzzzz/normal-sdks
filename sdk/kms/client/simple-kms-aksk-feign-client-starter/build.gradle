@@ -3,7 +3,7 @@ dependencies {
     api 'io.github.sure-zzzzzz:simple-kms-client-core:2.0.0'
 
     // aksk 底座（Feign 形态）：@AkskClientFeignClient 元注解与拦截器装配，本模块不重复装配
-    implementation 'io.github.sure-zzzzzz:simple-aksk-feign-redis-client-starter:3.1.0'
+    implementation 'io.github.sure-zzzzzz:simple-aksk-feign-redis-client-starter:3.1.1'
     compileOnly 'io.github.sure-zzzzzz:simple-aksk-client-core:3.1.0'
 
     // Spring Cloud OpenFeign（compileOnly，版本由根构建变体管理，宿主自行引入）
