@@ -1,7 +1,7 @@
 dependencies {
     api 'io.github.sure-zzzzzz:simple-feedback-client-core:1.0.1'
     // AKSK Feign 底座提供认证元注解与请求拦截器；本模块只负责 Feedback wire 适配。
-    implementation 'io.github.sure-zzzzzz:simple-aksk-feign-redis-client-starter:3.1.0'
+    implementation 'io.github.sure-zzzzzz:simple-aksk-feign-redis-client-starter:3.1.1'
     compileOnly 'io.github.sure-zzzzzz:simple-aksk-client-core:3.1.0'
     // 由宿主统一管理 Spring Boot / Spring Cloud 版本矩阵。
     compileOnly 'org.springframework.cloud:spring-cloud-starter-openfeign'

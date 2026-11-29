@@ -6,9 +6,9 @@
 
 ```groovy
 dependencies {
-    implementation 'io.github.sure-zzzzzz:simple-feedback-aksk-feign-client-starter:1.1.1'
+    implementation 'io.github.sure-zzzzzz:simple-feedback-aksk-feign-client-starter:1.1.2'
     implementation 'io.github.sure-zzzzzz:simple-feedback-client-core:1.0.1'
-    implementation 'io.github.sure-zzzzzz:simple-aksk-feign-redis-client-starter:3.1.0'
+    implementation 'io.github.sure-zzzzzz:simple-aksk-feign-redis-client-starter:3.1.1'
     implementation 'org.springframework.cloud:spring-cloud-starter-openfeign'
     implementation 'org.springframework.boot:spring-boot-starter-web'
 }
