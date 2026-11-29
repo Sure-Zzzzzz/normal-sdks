@@ -2,15 +2,15 @@
 
 CRM 契约的 Feign 接口层：声明式调用 CRM 商业事实服务（客户、目录、报价、订单、履约闭环），标注 AKSK 底座元注解 `@AkskClientFeignClient` 后由底座自动注入认证头，本模块不做任何传输或认证装配。
 
-适合已使用 Spring Cloud OpenFeign、需要在服务端调用 CRM 的应用。当前版本为 `1.2.1`，对接 `simple-crm-server-starter:1.1.0` 的 `/api/crm` 接口，Java 契约来自 `simple-crm-client-core:1.1.0`。Jakarta / Spring Cloud 2024.0.0 应用使用 `simple-crm-aksk-feign-client-jakarta-starter`，同一应用不得同时引入两条线。
+适合已使用 Spring Cloud OpenFeign、需要在服务端调用 CRM 的应用。当前版本为 `1.2.2`，对接 `simple-crm-server-starter:1.1.0` 的 `/api/crm` 接口，Java 契约来自 `simple-crm-client-core:1.1.0`。Jakarta / Spring Cloud 2024.0.0 应用使用 `simple-crm-aksk-feign-client-jakarta-starter`，同一应用不得同时引入两条线。
 
 ## 接入
 
 ```groovy
 dependencies {
-    implementation 'io.github.sure-zzzzzz:simple-crm-aksk-feign-client-starter:1.2.1'
+    implementation 'io.github.sure-zzzzzz:simple-crm-aksk-feign-client-starter:1.2.2'
     implementation 'org.springframework.cloud:spring-cloud-starter-openfeign'
-    implementation 'io.github.sure-zzzzzz:simple-aksk-feign-redis-client-starter:3.1.0'
+    implementation 'io.github.sure-zzzzzz:simple-aksk-feign-redis-client-starter:3.1.1'
     // AKSK 底座运行链的宿主义务件（Feign 3.x 用 feign-httpclient）：
     implementation 'io.github.openfeign:feign-httpclient'
     implementation 'org.springframework.boot:spring-boot-starter-data-redis'

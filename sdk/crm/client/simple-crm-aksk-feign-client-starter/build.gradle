@@ -3,7 +3,7 @@ dependencies {
     api 'io.github.sure-zzzzzz:simple-crm-client-core:1.1.0'
 
     // aksk 底座（Feign 形态）：@AkskClientFeignClient 元注解与拦截器装配，本模块不重复装配
-    implementation 'io.github.sure-zzzzzz:simple-aksk-feign-redis-client-starter:3.1.0'
+    implementation 'io.github.sure-zzzzzz:simple-aksk-feign-redis-client-starter:3.1.1'
     // client-core 契约（ProfileTokenManager / 常量），main 源码引用但对外不暴露
     compileOnly 'io.github.sure-zzzzzz:simple-aksk-client-core:3.1.0'
 
