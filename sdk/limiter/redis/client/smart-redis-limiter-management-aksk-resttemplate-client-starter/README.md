@@ -11,7 +11,7 @@
 ## 依赖坐标
 
 ```gradle
-implementation 'io.github.sure-zzzzzz:smart-redis-limiter-management-aksk-resttemplate-client-starter:1smart-redis-limiter-management-aksk-resttemplate-client-starter:1.1.0'
+implementation 'io.github.sure-zzzzzz:smart-redis-limiter-management-aksk-resttemplate-client-starter:1.1.1'
 implementation 'org.springframework.boot:spring-boot-starter-web'
 ```
 
